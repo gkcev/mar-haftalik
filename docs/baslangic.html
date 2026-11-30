@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Başlangıç notu</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap"><a class="brand" href="index.html">Haftalık MAR &amp; YZ Notu</a>
+<span>Havayolu perakendeciliği ve yapay zeka</span></div></header>
+<main class="wrap"><h1>Başlangıç notu (Kasım 2026)</h1><h2>Özet</h2>
+<p>Sektör "bilet satmaktan" "teklif (offer) ve sipariş (order) yönetmeye" geçiyor; yapay zeka (YZ) bu geçişin hem hızlandırıcısı hem de yeni bir satış kanalı oldu. Ana mesajlar:</p>
+<ul>
+<li><strong>Modern retailing yavaş ama ilerliyor.</strong> Sabre'e göre NDC, hava yolu rezervasyonlarının hâlâ yalnızca %5'i (3. çeyrek 2026). Offer tarafı hızlı, order (sipariş) tarafı yavaş ilerliyor. Öne çıkan örnek: Lufthansa Group ve Amadeus'un 9 havayolunda tek bir "Order ID" ile PNR ve e-bileti birleştirmesi.</li>
+<li><strong>YZ artık sohbet etmekten işlem yapmaya geçiyor.</strong> Virgin Atlantic ChatGPT içinde uygulama açtı (Mayıs 2026); Sabre + PayPal + Mindtrip uçtan uca YZ ile uçuş rezervasyonu sundu; Google ve OpenAI "ajan ile satın alma" standartlarını kuruyor. Ama bugün yolcuların yalnızca \~%2'si YZ'nin kendi adına rezervasyon yapmasına izin veriyor.</li>
+<li><strong>Gelirin ağırlık merkezi yan gelirler ve sadakat.</strong> 2025'te yan gelirler %13,4 büyüdü, toplam gelir %7,2. ABD'nin 4 büyük havayolunun sadakat programı geliri 27,9 milyar dolar.</li>
+<li><strong>Yeni fikirler:</strong> elite statü satışı, abonelikler, dinamik yan gelir fiyatlaması, kişiselleştirilmiş paketler (bundle).</li>
+<li><strong>Risk:</strong> YZ asistanları yolcuyu havayolunun kendi sitesi yerine OTA'lara yönlendirebilir (Bain araştırması). Dağıtımın kontrolü yeniden tartışmada.</li>
+</ul>
+<p><em>Not:</em> Kaynakların bir kısmı satıcı (vendor) blogu veya sektör yorumudur; bunlar ilgili yerde belirtildi. Rakamların çoğu şirket veya sektör kuruluşu beyanıdır.</p>
+<h2>Modern airline retailing: ne oluyor?</h2>
+<p><strong>Basit anlatım:</strong> Eskiden havayolu "koltuk + fiyat kodu" satardı; ürün e-bilete bağlıydı. Yeni modelde havayolu her yolcuya o an için özel bir <strong>teklif</strong> (koltuk + bagaj + yemek + lounge gibi) oluşturuyor ve satıştan sonra tek bir <strong>sipariş</strong> üzerinden yönetiyor. Bu, Amazon tarzı bir "sepet" mantığı demek.</p>
+<p><strong>Mevcut durum (2026):</strong></p>
+<ul>
+<li><strong>NDC payı hâlâ küçük.</strong> Sabre'in 3. çeyrek 2026 sonuçlarına göre NDC, hava yolu rezervasyonlarının %5'i. Sabre, IATA'nın "2030'a kadar tam offer/order geçişi" öngörüsüne katılmıyor. Sabre ayrıca Kenya Airways ile Mosaic (offer-order) anlaşması yaptı ve United ile dağıtım anlaşmasını (United'ın NDC içeriği dahil) yeniledi.</li>
+<li><strong>Order tarafında somut adım: Lufthansa Group + Amadeus.</strong> Ocak 2026'da duyurulan tek "Order ID", Amadeus Nevio üzerinde çalışıyor ve IATA'nın ONE Order standardıyla uyumlu. Lufthansa, Austrian, Brussels, Swiss, Edelweiss, Discover, Eurowings, Air Dolomiti ve Lufthansa CityLine'ı kapsıyor.</li>
+<li><strong>Beklenen yön (sektör yorumu):</strong> 2026'nın "kavramı kanıtlama"dan "normalleştirmeye" geçiş yılı olması bekleniyor: seçili kanallarda tam Order pilotları, NDC API'lerinin güvenilir ve "sıkıcı" hale gelmesi, satış sonrası upsell ve dinamik oluşturulan yan ürünler. GDS'ler "çoklu kaynak toplayıcı" olarak yeniden konumlanıyor.</li>
+<li><strong>Gerilim noktası:</strong> Havayolları müşteriyle doğrudan bağı geri almak ve dağıtım maliyetini düşürmek istiyor; acente/TMC tarafı ise parçalanmış, tam standartlaşmamış bir ekosistemden ve satış sonrası değişiklik yönetimindeki zorluktan şikâyetçi.</li>
+<li><strong>Dinamik fiyatlama:</strong> Sürekli (continuous) fiyatlama, bağlama göre teklif ve dinamik paketler öne çıkan sinyaller. Teklifler satın alma geçmişine, sadakat statüsüne, cihaza ve aciliyete göre değişebiliyor.</li>
+</ul>
+<p><strong>Strateji için okuma:</strong> Asıl rekabet avantajı artık "NDC'ye geçtik mi" değil, offer'ı ne kadar akıllı kurduğumuz ve order'ı kendi kontrolümüzde tutup tutmadığımız. Sabre'in de belirttiği gibi, havayolları kısa vadeli gelir getiren offer tarafına öncelik veriyor; order tarafı daha yavaş.</p>
+<h2>Havayollarının yapay zeka planları ve bugün yaptıkları</h2>
+<p><strong>Basit anlatım:</strong> YZ üç yerde kullanılıyor: (1) müşteriyle konuşma ve hizmet, (2) teklif/fiyat üretme, (3) yeni bir satış kanalı olarak dış YZ asistanları (ChatGPT, Gemini, Copilot).</p>
+<p><strong>Canlıda olanlar</strong></p>
+<ul>
+<li><strong>Virgin Atlantic:</strong> Mayıs 2026'da ChatGPT içinde kendi uygulamasını açan ilk havayolu olarak anılıyor (OpenAI ve Tomoro ile). Ücretli keşif ChatGPT'de, rezervasyon ve ödeme Virgin'in sitesi/uygulamasında yapılıyor.</li>
+<li><strong>Malaysia Airlines "Mavis":</strong> 24 Şubat 2026'da devreye giren, Ada platformuyla kurulmuş "ajan" müşteri hizmetleri asistanı (uçuş durumu, rezervasyon yönetimi, check-in, sadakat). Sıradaki: ses, itinerary builder.</li>
+<li><strong>Skyscanner:</strong> ChatGPT içinde uygulama (Şubat 2026); ayrıca Microsoft Copilot Actions entegrasyonu.</li>
+<li><strong>Sabre + PayPal + Mindtrip:</strong> Mayıs 2026'da "Mindtrip Flights" ile uçtan uca YZ ile uçuş rezervasyonu. Sabre bir "güvence katmanı" ile YZ'nin uydurma fiyat/tarih üretmesini engellediğini söylüyor.</li>
+<li><strong>Daha önce:</strong> Delta AI Concierge (Şubat 2025), Qatar Airways Sama (Mart 2025), Iberia GPT Store (Haziran 2025).</li>
+</ul>
+<p><strong>Hazırlanan / pilot aşamasında</strong></p>
+<ul>
+<li><strong>Amadeus raporu (Haziran 2026, Microsoft destekli; Azul, Icelandair, Southwest ile görüşmelere dayalı):</strong> 5 kullanım alanı: otomatik sesli yeniden rezervasyon, ajan ticareti (website/app/çağrı merkezi), akıllı dijital pazarlama, turnaround (yer hizmetleri) karar desteği, kişiselleştirilmiş teklif. Microsoft yöneticisi çoğu havayolunun önümüzdeki 18 ayda keşiften gerçek kullanıma geçeceğini söylüyor.</li>
+<li><strong>Google:</strong> Ocak 2026'da Universal Commerce Protocol (UCP) duyurdu; YZ ajanları keşif, ödeme ve satın almayı yapabilecek. Uçuş/otel rezervasyonu "sırada" ve I/O 2026'da önizlendi, ancak hâlâ geliştirme aşamasında. Anthropic'in MCP standardıyla uyumlu.</li>
+<li><strong>Sabre:</strong> MCP sunucusu ve ajan API'leri sunan ilk firmalardan biri olduğunu söylüyor; "tüm büyük ajan platformlarıyla" görüştüğünü belirtiyor ama isim vermiyor. Ajan trafiğinden nasıl gelir elde edeceği (işlem, hesaplama veya rezervasyon başına) henüz belli değil; gelecek yıl beklentilerine dahil değil.</li>
+</ul>
+<p><strong>Dikkat edilecekler</strong></p>
+<ul>
+<li>Skift araştırmasına göre yolcuların yalnızca \~%2'si YZ'nin kendi adına rezervasyon yapmasına izin veriyor. Yani hacim henüz küçük.</li>
+<li>Bain'e göre büyük dil modelleri yolcuyu sistematik biçimde havayolu sitesi yerine OTA'lara yönlendiriyor. Bu, doğrudan kanal stratejisi için doğrudan bir risk.</li>
+<li>Havayolları için pratik soru: YZ asistanlarına teklifimizi hangi veri, fiyat ve marka kontrolüyle açacağız?</li>
+</ul>
+<h2>Yeni gelir kaynakları ve para kazanma yöntemleri</h2>
+<p><strong>Büyük resim (IdeaWorksCompany 2026 Yearbook, Eylül 2026):</strong> 2025'te karşılaştırılabilir 58 havayolunun yan geliri %13,4 arttı; toplam gelir %7,2 arttı. Bu havayolları bir yılda 13,2 milyar dolar ek yan gelir yarattı. Yıllık 1 milyar dolar ve üzeri yan gelir üreten havayolu sayısı 27'den 30'a çıktı. Yolcu başına yan gelir %10,7, diğer gelirler ise %3,3 arttı (CAPA).</p>
+<table>
+<thead>
+<tr>
+<th>Havayolu</th>
+<th>Gösterge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frontier / Spirit / Allegiant</td>
+<td>Yan gelir payı %60,2 / %59,8 / %59,6</td>
+</tr>
+<tr>
+<td>Jet2.com</td>
+<td>Yolcu başı 100,73 dolar (Yearbook'un 19 yıllık rekoru)</td>
+</tr>
+<tr>
+<td>Southwest</td>
+<td>Yolcu başı 58,25 dolar (yaklaşık %20 artış)</td>
+</tr>
+<tr>
+<td>United / Delta / American</td>
+<td>11,5 / \~10,8 / 9,7 milyar dolar yan gelir</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Öne çıkan yöntemler</strong></p>
+<ol>
+<li><strong>Sadakat programları en büyük kalem.</strong> American, Delta, Southwest ve United'ın birlikte sadakat geliri 27,9 milyar dolar (yolcu başına ortalama 37,72 dolar). Mil kullanımı bagaj, Wi-Fi ve yiyecek gibi küçük harcamalara da açılıyor.</li>
+<li><strong>Elite statü satışı.</strong> Loyalty Status Co. yöneticilerine göre elite üyeler müşterilerin %3-7'si ama gelirin %20-30'u. "Statü hızlandırıcı", ücretli statü koruma, ara seviye statüler ve kişiselleştirilmiş avantajlar öneriliyor. <em>Not: Bu, statü satış gelirine dair bir ölçüm değil, ilgili şirketin görüşü.</em></li>
+<li><strong>Paketler (bundle) ve dinamik teklifler.</strong> Konfor paketi (ekstra bacak mesafesi + yemek), lounge, hızlı güvenlik, sürekli fiyatlama. Bunlar PROS gibi satıcıların öne çıkardığı uygulamalar; yüzdelik getiri verilmemiş.</li>
+<li><strong>Abonelikler ve yeni ücret kalemleri.</strong> United Premier Access aboneliği, Delta SkyMiles statü challenge'ları, koltuk seçimi abonelikleri; öncelikli güvenlik, özel çağrı hattı ve üst bagaj garantisi gibi yeni ücret kategorileri. <em>Not: bu kısım genel bir blogdan, kanıt zayıf.</em></li>
+<li><strong>Premium kabinlere yatırım.</strong> Yearbook, yan gelir trendlerini premium koltuk yatırımlarıyla ilişkilendiriyor.</li>
+<li><strong>Ödeme ve otel gibi yan kalemler (Sabre):</strong> otel ekleme oranı %35'in üzerinde, ödeme geliri yıllık yaklaşık 60 milyon dolar seviyesinde (aracı tarafı için gösterge).</li>
+</ol>
+<p><strong>Perakende medyası (retail media):</strong> Okunan kaynaklarda bu konuda somut bir haber veya rakam bulunmadı; ayrı araştırılması gerekir.</p>
+<p><strong>Strateji için okuma:</strong> CAPA'nın ifadesiyle havayolları "ulaşımın fiyatı ile daha geniş seyahat değerini" ayırıyor: ücret, markalı ürün, koltuk, bagaj, sadakat ve ödeme ayrı gelir kolları.</p>
+<h2>Ortaklıklar, anlaşmalar ve teknoloji haberleri</h2>
+<table>
+<thead>
+<tr>
+<th>Tarih</th>
+<th>Taraflar</th>
+<th>Ne oldu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kasım 2026</td>
+<td>Sabre – Kenya Airways</td>
+<td>Mosaic (offer-order) ve rezervasyon/retailing teknolojisi anlaşması</td>
+</tr>
+<tr>
+<td>Kasım 2026</td>
+<td>Sabre – United Airlines</td>
+<td>Dağıtım anlaşması yenilendi; United'ın NDC içeriğine erişim sürüyor</td>
+</tr>
+<tr>
+<td>Haziran 2026</td>
+<td>Amadeus – Microsoft</td>
+<td>Havayollarında ajan YZ raporu: 5 kullanım alanı</td>
+</tr>
+<tr>
+<td>Mayıs 2026</td>
+<td>Virgin Atlantic – OpenAI – Tomoro</td>
+<td>ChatGPT içinde havayolu uygulaması</td>
+</tr>
+<tr>
+<td>Mayıs 2026</td>
+<td>Sabre – PayPal – Mindtrip</td>
+<td>Uçtan uca ajan YZ ile uçuş rezervasyonu (Mindtrip Flights)</td>
+</tr>
+<tr>
+<td>Şubat 2026</td>
+<td>Malaysia Airlines – Ada</td>
+<td>"Mavis" ajan müşteri hizmetleri asistanı</td>
+</tr>
+<tr>
+<td>Şubat 2026</td>
+<td>Skyscanner – OpenAI</td>
+<td>ChatGPT uygulaması (UK, ABD)</td>
+</tr>
+<tr>
+<td>Ocak 2026</td>
+<td>Lufthansa Group – Amadeus</td>
+<td>9 havayolu için tek "Order ID" (Nevio)</td>
+</tr>
+<tr>
+<td>Ocak 2026</td>
+<td>Google (NRF)</td>
+<td>Universal Commerce Protocol; MCP uyumlu</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Diğer teknoloji sinyalleri</strong></p>
+<ul>
+<li>American Airlines, 500 uçaklık ağını 2027'den itibaren Starlink'e bağlamayı taahhüt etti.</li>
+<li>Sabre, 17 Kasım 2026'da Investor Day yapacak; ajan YZ ve Mosaic ile ilgili ayrıntıların gelmesi olası.</li>
+<li>Sabre: 3. çeyrekte havayolu teknolojisi geliri 144 milyon dolar; yıl sonu düzeltilmiş FAVÖK beklentisi \~610 milyon dolara yükseltildi.</li>
+<li>Orta Doğu çatışması ve yakıt fiyatları, Sabre'e göre rezervasyon hacminde 300-400 baz puanlık baskı yarattı.</li>
+</ul>
+<p><strong>Anlaşma örüntüsü:</strong> Havayolu ile OpenAI/Google/Microsoft arasında büyük, isimli sözleşmeler yerine; teknoloji sağlayıcıları (Sabre, Amadeus) ve ödeme/aggregator oyuncuları (PayPal, Mindtrip, Skyscanner) üzerinden ilerleyen bir yapı görüyoruz. Okunan kaynaklarda Anthropic ile bir havayolu anlaşması yok; yalnızca MCP standardı.</p>
+<h2>Strateji birimi için çıkarımlar ve izlenecekler</h2>
+<ol>
+<li><strong>Offer zekâsı ana rekabet alanı.</strong> Sabre ve sektör yorumları offer tarafının daha hızlı ilerlediğini söylüyor; order'a geçiş yavaş. Önce teklif kalitesi (paketleme, kişiselleştirme, dinamik fiyat), sonra order mimarisi.</li>
+<li><strong>YZ asistanları yeni bir dağıtım kanalı.</strong> Virgin Atlantic modeli (keşif YZ'de, ödeme kendi kanalında) doğrudan kanal kontrolünü korumanın bir örneği. Bain bulgusu (OTA'ya yönlendirme eğilimi) bu konuda bir uyarı.</li>
+<li><strong>Hacim henüz küçük, ama hazırlık için erken değil.</strong> Yolcuların \~%2'si YZ'ye rezervasyon yetkisi veriyor; Microsoft yöneticisi 18 ay içinde keşiften uygulamaya geçiş bekliyor.</li>
+<li><strong>Sadakat ve statü gelir kolu olarak.</strong> Elite üyeler gelirin %20-30'unu getiriyor; statü ürünleri tartışılan bir fırsat (kanıt şimdilik sektör görüşü).</li>
+<li><strong>Veri temeli.</strong> Amadeus raporunun ilk önerisi: önce veri temeli, sonra yüksek etkili iş akışları ve yönetişim.</li>
+</ol>
+<p><strong>Önümüzdeki dönemde izlenecekler:</strong> Sabre Investor Day (17 Kasım 2026); Google'ın uçuş rezervasyonu yayılımı; Sabre'in ajan trafiği için gelir modeli; Lufthansa Order ID'nin yaygınlaşması ve diğer havayollarının benzer duyuruları; perakende medyası haberleri (bu notta kapsanmadı).</p>
+<p><strong>Kaynaklara dair not:</strong> BusinessTravelNews sayfası okunamadı, CAPA yazısı üyelik duvarı arkasında olduğundan yalnızca özeti görüldü. Sabre görüşmesinin soru-cevap kısmı özet üzerinden değerlendirildi, bu nedenle daha az güvenilir.</p>
+<h2>Kaynaklar</h2>
+<ul>
+<li><a href="https://www.fool.com/earnings/call-transcripts/2026/11/05/sabre-corp-sabr-q3-2026-earnings-call-transcript">Sabre Q3 2026 kazanç görüşmesi</a></li>
+<li><a href="https://travelinmotion.ch/2026/01/06/modern-airline-retailing-outlook-2026-steady-momentum-and-initial-breakthroughs/">Travel in Motion, Modern Airline Retailing Outlook 2026</a></li>
+<li><a href="https://www.odisseymag.com/2026/07/22/airline-retailing-ndc-offers-orders/">Odissey, Airline retailing NDC ve Offers &amp; Orders</a></li>
+<li><a href="https://www.oag.com/blog/march-2026-the-month-agentic-travel-gets-real">OAG, Mart 2026: Agentic Travel</a></li>
+<li><a href="https://www.oag.com/blog/ai-stops-talking-starts-transacting">OAG, Haziran 2026: AI Stops Talking and Starts Transacting</a></li>
+<li><a href="https://www.oag.com/blog/three-airline-tech-innovations-defining-early-2026">OAG, Early 2026 innovations</a></li>
+<li><a href="https://amadeus.com/en/newsroom/press-releases/agentic-ai-airlines-amadeus">Amadeus, ajan YZ raporu</a></li>
+<li><a href="https://pros.com/learn/blog/agentic-ai-next-leap-airline-offer-creation-revenue-management/">PROS, Agentic AI ve offer yaratma</a></li>
+<li><a href="https://pros.com/learn/blog/early-2026-signals-major-shift-airline-retail/">PROS, Early 2026 airline retail</a></li>
+<li><a href="https://aerospaceglobalnews.com/news/airline-fees-ancillary-revenue-growth-2026/">Aerospace Global News, Yan gelirler</a></li>
+<li><a href="https://centreforaviation.com/analysis/reports/ancillary-revenue-is-no-longer-ancillary-to-the-airline-business-754588">CAPA, Ancillary revenue</a></li>
+<li><a href="https://travelprofessionalnews.com/have-airlines-found-their-next-ancillary-revenue-stream-loyalty-experts-say-its-elite-status">Travel Professional News, elite statü</a></li>
+<li><a href="https://theflyingengineer.com/airline-strategies-2026/">The Flying Engineer, 2026 stratejileri</a></li>
+</ul></main>
+<footer class="wrap">Haberler kamuya açık kaynaklardan derlenmiştir; her maddenin yanında kaynak linki vardır.</footer>
+</body></html>
